@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="XAiRDz" name="amp-sim" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="ramonmoncao"
+              maxBinaryFileSize="20971520" headerPath="..\..\ThirdParty\chowdsp_wdf\include&#10;..\..\ThirdParty\cppflow\include&#10;..\..\ThirdParty\tensorflow_c\include">
+  <MAINGROUP id="uMia2W" name="amp-sim">
+    <GROUP id="{96AA0354-CFA2-4C2A-7125-475FCC310473}" name="Source">
+      <FILE id="XwDzml" name="background.png" compile="0" resource="1" file="background.png"/>
+      <GROUP id="{AE476FA1-2738-A405-9240-AEFC5C70EA0C}" name="AmplifierProcessor">
+        <GROUP id="{A48F41E6-FBF0-6C70-2A56-79F10F2E007E}" name="Test">
+          <FILE id="u11Cgy" name="AmplifierDebugTest.cpp" compile="1" resource="0"
+                file="Source/AmplifierDebugTest.cpp"/>
+          <FILE id="iCGQ1f" name="AmplifierDebugTest.h" compile="0" resource="0"
+                file="Source/AmplifierDebugTest.h"/>
+        </GROUP>
+        <FILE id="w8Mvkd" name="AmplifierProcessor.cpp" compile="1" resource="0"
+              file="Source/AmplifierProcessor.cpp"/>
+        <FILE id="gk5cCT" name="AmplifierProcessor.h" compile="0" resource="0"
+              file="Source/AmplifierProcessor.h"/>
+        <GROUP id="{452B243F-142D-8C5E-8EC0-5340E6729924}" name="ToneStack">
+          <FILE id="yos76X" name="ToneStackProcessor.cpp" compile="1" resource="0"
+                file="Source/ToneStackProcessor.cpp"/>
+          <FILE id="agdhf5" name="ToneStackProcessor.h" compile="0" resource="0"
+                file="Source/ToneStackProcessor.h"/>
+        </GROUP>
+        <GROUP id="{252ACF7F-95B0-8A1F-3B35-C3A9E7F48A93}" name="PreAmp">
+          <GROUP id="{501C4B98-8F6E-8523-9EFA-355B692A8473}" name="Triode">
+            <FILE id="F6mGW5" name="TriodeNNProcessor.cpp" compile="1" resource="0"
+                  file="Source/TriodeNNProcessor.cpp"/>
+            <FILE id="ZIUp6o" name="TriodeNNProcessor.h" compile="0" resource="0"
+                  file="Source/TriodeNNProcessor.h"/>
+          </GROUP>
+          <FILE id="BHI0yE" name="PreAmpProcessor.cpp" compile="1" resource="0"
+                file="Source/PreAmpProcessor.cpp"/>
+          <FILE id="xWNtuJ" name="PreAmpProcessor.h" compile="0" resource="0"
+                file="Source/PreAmpProcessor.h"/>
+        </GROUP>
+      </GROUP>
+      <FILE id="vHh3b9" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="NxRVbc" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="NlNAMk" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="NW2rIi" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <VS2022 targetFolder="Builds/VisualStudio2022" externalLibraries="tensorflow.lib">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" libraryPath="..\..\ThirdParty\tensorflow_c\lib"/>
+        <CONFIGURATION isDebug="0" name="Release" libraryPath="..\..\ThirdParty\tensorflow_c\lib"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_devices" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_formats" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_processors" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_audio_utils" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_core" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_data_structures" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_dsp" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_events" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_graphics" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_gui_basics" path="C:\Users\Ramon\JUCE\modules"/>
+        <MODULEPATH id="juce_gui_extra" path="C:\Users\Ramon\JUCE\modules"/>
+      </MODULEPATHS>
+    </VS2022>
+  </EXPORTFORMATS>
+</JUCERPROJECT>

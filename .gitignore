@@ -1,0 +1,54 @@
+# JUCE and C++ build files
+*.sln
+*.vcxproj*
+*.xcodeproj*
+*.user
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.app
+*.o
+*.a
+*.lib
+*.lo
+*.ilk
+*.pdb
+*.idb
+*.DS_Store
+*.vs/
+*.vscode/
+build/
+Builds/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python
+__pycache__/
+*.pyc
+
+# TensorFlow and model files
+*.pb
+*.h5
+*.ckpt
+*.tflite
+*.pbtxt
+
+# Ignore TensorFlow C API binaries (too large for git)
+amp-sim/ThirdParty/tensorflow_c/lib/
+# Ignore model weights and checkpoints
+C:/AudioPlugins/Models/
+models/
+saved_model/
+variables/
+assets/
+
+# Ignorar arquivos de build do projeto amp-sim
+amp-sim/Builds/
+amp-sim/JuceLibraryCode/
+
+# Ignorar modelo do triodo treinado
+machine-learn/triode_model/
